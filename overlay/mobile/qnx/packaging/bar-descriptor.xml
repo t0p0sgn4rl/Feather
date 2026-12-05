@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<qnx xmlns="http://www.qnx.com/schemas/application/1.0">
+  <id>com.damianol.gecko.browser</id>
+  <name>Feather</name>
+  <versionNumber>1.0.0</versionNumber>
+  <buildId>7</buildId>
+  <description>Feather — Native Mozilla Gecko 163 Mobile Browser for BlackBerry 10 (QNX Screen + BPS + WebRender SWGL)</description>
+  <author>Feather Project</author>
+  <platformVersion>10.3.1.995</platformVersion>
+
+  <initialWindow>
+    <aspectRatio>portrait</aspectRatio>
+    <autoOrients>false</autoOrients>
+    <systemChrome>none</systemChrome>
+    <transparent>false</transparent>
+  </initialWindow>
+
+  <icon>
+    <image>icon.png</image>
+    <image>icon-86.png</image>
+  </icon>
+
+  <invoke-target id="com.damianol.gecko.browser.open">
+    <type>APPLICATION</type>
+    <invoke-target-name>Feather</invoke-target-name>
+    <icon>
+      <image>icon.png</image>
+    </icon>
+    <filter>
+      <action>bb.action.OPEN</action>
+      <action>bb.action.VIEW</action>
+      <mime-type>*</mime-type>
+      <property var="uris" value="http:,https:"/>
+    </filter>
+    <filter>
+      <action>bb.action.OPEN</action>
+      <action>bb.action.VIEW</action>
+      <mime-type>text/html</mime-type>
+      <mime-type>text/plain</mime-type>
+      <property var="uris" value="file://"/>
+      <property var="exts" value="html,htm,txt"/>
+    </filter>
+  </invoke-target>
+
+  <env var="LD_LIBRARY_PATH" value="app/native:/usr/lib:/lib"/>
+  <env var="MOZ_FORCE_DISABLE_E10S" value="1"/>
+
+  <permission>access_internet</permission>
+  <permission>access_shared</permission>
+
+  <action system="true">run_native</action>
+  <action system="true">play_audio</action>
+
+  <asset path="icon.png">icon.png</asset>
+  <asset path="icon-86.png">icon-86.png</asset>
+  <asset path="gre/libxul.so">libxul.so</asset>
+  <asset path="gre/libnss3.so">libnss3.so</asset>
+  <asset path="gre/libgkcodecs.so">libgkcodecs.so</asset>
+  <asset path="gre/liblgpllibs.so">liblgpllibs.so</asset>
+  <asset path="gre/libmozavutil.so">libmozavutil.so</asset>
+  <asset path="gre/libmozavcodec.so">libmozavcodec.so</asset>
+  <asset path="gre/dependentlibs.list">dependentlibs.list</asset>
+  <asset path="gre/greprefs.js">greprefs.js</asset>
+  <asset path="gre/chrome.manifest">chrome.manifest</asset>
+  <asset path="gre/default.locale">default.locale</asset>
+  <asset path="gre/actors">actors</asset>
+  <asset path="gre/chrome">chrome</asset>
+  <asset path="gre/components">components</asset>
+  <asset path="gre/contentaccessible">contentaccessible</asset>
+  <asset path="gre/defaults">defaults</asset>
+  <asset path="gre/dictionaries">dictionaries</asset>
+  <asset path="gre/gmp-clearkey">gmp-clearkey</asset>
+  <asset path="gre/gmp-fake">gmp-fake</asset>
+  <asset path="gre/gmp-fakeopenh264">gmp-fakeopenh264</asset>
+  <asset path="gre/hyphenation">hyphenation</asset>
+  <asset path="gre/localization">localization</asset>
+  <asset path="gre/modules">modules</asset>
+  <asset path="gre/moz-src">moz-src</asset>
+  <asset path="gre/res">res</asset>
+  <asset path="gre/qnx-browser">qnx-browser</asset>
+
+  <configuration name="Device-Release">
+    <entryPointType>Qnx/Elf</entryPointType>
+    <platformArchitecture>armle-v7</platformArchitecture>
+    <asset path="gre/gecko-qnx-browser" entry="true" type="Qnx/Elf">gecko-qnx-browser</asset>
+  </configuration>
+</qnx>

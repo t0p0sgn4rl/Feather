@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feather — Home</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "DejaVu Sans", sans-serif;
+      background: #121212;
+      color: #f3f4f6;
+      padding: 12px;
+    }
+    .hero {
+      background: #1e2430;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+    h1 {
+      font-size: 18px;
+      color: #f8fafc;
+      line-height: 1.2;
+    }
+    .sub {
+      font-size: 11px;
+      color: #93c5fd;
+    }
+    p {
+      font-size: 12px;
+      line-height: 1.4;
+      color: #cbd5e1;
+    }
+    .links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    a {
+      display: block;
+      padding: 10px 8px;
+      border-radius: 8px;
+      background: #171717;
+      border: 1px solid #333842;
+      color: #60a5fa;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 12px;
+      text-align: center;
+    }
+    .tips {
+      font-size: 11px;
+      color: #9ca3af;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="brand">
+      <img src="chrome://qnxbrowser/content/feather-logo.png" alt="Feather" />
+      <div>
+        <h1>Feather</h1>
+        <div class="sub">Mobile Gecko 163 on BlackBerry Q10</div>
+      </div>
+    </div>
+    <p>Compact mobile browsing with native QNX Screen, SWGL, and BB10 integration.</p>
+    <div class="links">
+      <a href="https://en.wikipedia.org/">Wikipedia</a>
+      <a href="https://lite.duckduckgo.com/lite/">DuckDuckGo</a>
+      <a href="https://developer.mozilla.org/">MDN Docs</a>
+      <a href="https://example.com/">example.com</a>
+    </div>
+  </div>
+  <div class="hero tips">
+    <strong>Shortcuts:</strong> Ctrl+L URL · Ctrl+T New Tab · Ctrl+W Close · Ctrl+R Reload · Ctrl+D Bookmark · Ctrl+F Find · Top Bezel Menu
+  </div>
+</body>
+</html>

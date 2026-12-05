@@ -1,0 +1,31 @@
+# Generated source and build output
+/gecko/
+/out/
+/build-*/
+*.bar
+*.bar.sha256
+*.o
+*.so
+*.a
+*.rlib
+*.dSYM/
+
+# Rust and toolchain caches
+target/
+.cargo/
+.mozbuild/
+
+# Local editor and agent state
+.DS_Store
+.idea/
+.vscode/
+.codegraph/
+.projectmem/
+.claude/
+.codex/
+.agents/
+
+# Logs and temporary files
+*.log
+core
+core.*

@@ -1,0 +1,47 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+with Files("**"):
+    BUG_COMPONENT = ("Core", "Widget")
+
+EXPORTS.mozilla.widget += [
+    "nsWindow.h",
+    "QnxAppShell.h",
+    "QnxInput.h",
+    "QnxScreenSurface.h",
+]
+
+UNIFIED_SOURCES += [
+    "nsWindow.cpp",
+    "QnxAppShell.cpp",
+    "QnxGfxInfo.cpp",
+    "QnxInput.cpp",
+    "QnxScreenHelper.cpp",
+    "QnxScreenSurface.cpp",
+]
+
+XPCOM_MANIFESTS += [
+    "components.conf",
+]
+
+LOCAL_INCLUDES += [
+    "/toolkit/xre",
+    "/widget",
+    "/widget/headless",
+    "/xpcom/components",
+]
+
+OS_LIBS += [
+    "bps",
+    "screen",
+]
+
+include("/ipc/chromium/chromium-config.mozbuild")
+
+FINAL_LIBRARY = "xul"
+
+SOURCE_HEADERS += [
+    "QnxGfxInfo.h",
+    "QnxScreenHelper.h",
+]
